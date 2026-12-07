@@ -1,0 +1,55 @@
+{
+  "棉制针织男衬衫": [
+    {
+      "id": "shirt-A",
+      "steps": [
+        {"rule": "heading-match", "citation": "品目62.05", "claim": "衬衫应归入男衬衫品目62.05", "candidates": ["6205.20"], "chosen": "6205.20"}
+      ],
+      "final_code": "6205.20"
+    },
+    {
+      "id": "shirt-B",
+      "steps": [
+        {"rule": "chapter-note", "citation": "章注62-1", "claim": "章注62-1把针织服装排除在第62章之外,应归第61章", "candidates": ["6105", "6109"], "chosen": "6105"},
+        {"rule": "specific-over-general", "citation": "归类总规则三(一)", "claim": "男衬衫列名比T恤衫、汗衫更具体", "candidates": ["6105", "6109"], "chosen": "6105"},
+        {"rule": "heading-match", "citation": "子目6105.20", "claim": "棉制针织男衬衫对得上列名", "candidates": ["6105.20", "6105.90"], "chosen": "6105.20"}
+      ],
+      "final_code": "6105.20"
+    }
+  ],
+  "瓷制茶具套装": [
+    {
+      "id": "tea-A",
+      "steps": [
+        {"rule": "essential-character", "citation": "归类总规则三(二)", "claim": "成套货按基本特征归类,以茶杯计", "candidates": ["6912.00"], "chosen": "茶杯"}
+      ],
+      "final_code": "6912.00"
+    },
+    {
+      "id": "tea-B",
+      "steps": [
+        {"rule": "essential-character", "citation": "归类总规则三(二)", "claim": "成套茶具以茶壶构成基本特征", "candidates": ["6911", "6912"], "chosen": "茶壶"},
+        {"rule": "specific-over-general", "citation": "归类总规则三(一)", "claim": "瓷制列名与材质相符,压过陶制", "candidates": ["6911.10", "6912.00"], "chosen": "6911.10"}
+      ],
+      "final_code": "6911.10"
+    }
+  ],
+  "棉涤混纺针织套头衫": [
+    {
+      "id": "pullover-A",
+      "steps": [
+        {"rule": "chapter-note", "citation": "章注62-1", "claim": "针织服装归第61章", "candidates": ["6110"], "chosen": "6110"},
+        {"rule": "later-code", "citation": "归类总规则三(三)", "claim": "棉制与化纤制之间取棉制", "candidates": ["6110.20", "6110.30"], "chosen": "6110.20"}
+      ],
+      "final_code": "6110.20"
+    },
+    {
+      "id": "pullover-B",
+      "steps": [
+        {"rule": "chapter-note", "citation": "章注62-1", "claim": "针织服装归第61章", "candidates": ["6110"], "chosen": "6110"},
+        {"rule": "later-code", "citation": "归类总规则三(三)", "claim": "棉与化纤均说得通,取靠后税号", "candidates": ["6110.20", "6110.30"], "chosen": "6110.30"}
+      ],
+      "final_code": "6110.30"
+    }
+  ]
+}
